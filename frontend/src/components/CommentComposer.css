@@ -1,0 +1,40 @@
+.comment-composer {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.comment-composer-input {
+  flex: 1;
+}
+
+.comment-composer-input textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.comment-composer-input textarea:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.comment-composer-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.comment-composer-login {
+  border: 1.5px dashed var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  padding: 18px;
+  text-align: center;
+  margin-bottom: 32px;
+  color: var(--color-ink-soft);
+  font-size: 14.5px;
+}

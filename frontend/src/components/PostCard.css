@@ -1,0 +1,66 @@
+.post-card {
+  position: relative;
+  padding: 22px 24px 20px 26px;
+  margin-bottom: 18px;
+  background: var(--color-paper-raised);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--accent, var(--color-accent));
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.post-card:hover {
+  box-shadow: 0 4px 16px rgba(26, 26, 46, 0.06);
+  transform: translateY(-1px);
+}
+
+.post-card-link {
+  display: block;
+  color: inherit;
+}
+.post-card-link:hover {
+  text-decoration: none;
+}
+
+.post-card-title {
+  font-size: 23px;
+  margin-bottom: 8px;
+  color: var(--color-ink);
+}
+
+.post-card-excerpt {
+  color: var(--color-ink-soft);
+  font-size: 15px;
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.post-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.post-card-author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-ink);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+.post-card-author:hover {
+  text-decoration: none;
+  color: var(--color-accent);
+}
+
+.post-card-author-name {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  text-transform: lowercase;
+}
+
+.post-card-dot {
+  color: var(--color-border-strong);
+}

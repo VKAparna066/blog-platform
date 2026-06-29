@@ -1,0 +1,83 @@
+.home {
+  padding-top: 48px;
+  padding-bottom: 80px;
+  flex: 1;
+}
+
+.home-hero {
+  margin-bottom: 40px;
+}
+
+.home-hero .mono-label {
+  margin-bottom: 14px;
+}
+
+.home-title {
+  font-size: 38px;
+  line-height: 1.18;
+  font-weight: 500;
+  max-width: 600px;
+}
+
+.home-title em {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.home-search {
+  margin-bottom: 32px;
+}
+
+.home-search input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-paper-raised);
+  font-size: 15px;
+  color: var(--color-ink);
+}
+
+.home-search input:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.home-feed {
+  margin-top: 8px;
+}
+
+.home-empty {
+  text-align: center;
+  padding: 60px 0;
+  color: var(--color-ink-soft);
+}
+
+.home-empty .mono-label {
+  margin-bottom: 8px;
+}
+
+.home-skeletons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.home-skeleton-card {
+  height: 130px;
+  border-radius: var(--radius-md);
+}
+
+.home-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 36px;
+}
+
+@media (max-width: 560px) {
+  .home-title {
+    font-size: 30px;
+  }
+}
